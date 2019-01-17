@@ -20,6 +20,7 @@ People upload their art to platforms like Instagram, DeviantArt, Behnace. What i
 
 ### Understanding 0x
 - [Beginner's Guide](https://blockonomi.com/0x-guide/)
+- [Talk by Fabio Berger](https://www.youtube.com/watch?v=Ub8Qakn37sg)
 - [Docs](https://0x.org/docs/)
 - [Explorable Ideas](https://blog.0xproject.com/22-ideas-to-explore-with-0x-4d551c10dd4e)
 - [About the Hackathon](https://blog.0xproject.com/0x-coinlist-hackathon-3b48ddbfd21c)
